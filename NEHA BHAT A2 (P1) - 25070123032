@@ -1,0 +1,368 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "toc_visible": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Kd00od2ZmGmG",
+        "outputId": "1c6814f5-5373-4cbc-9154-298938b5a20e"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, welcome to python programming\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Hello, welcome to python programming\")\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = \"HELLO\"\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lGK5IJaqnkJ8",
+        "outputId": "a5892506-9712-4173-9508-a05afc23463e"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "HELLO\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Hello\"); print(\"My name is Neha\"); print(\"I am 19 years old\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VDdyOymjnzNn",
+        "outputId": "dde4e64c-a49f-4f25-f751-13d24303dbbc"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello\n",
+            "My name is Neha\n",
+            "I am 19 years old\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# TO PRINT NUMBERS\n",
+        "a = 1\n",
+        "print(a)\n",
+        "print(365)\n",
+        "print(7565430)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "HCx5ZP1moPXJ",
+        "outputId": "33b709e5-fec3-482b-e63e-0f31d25d788d"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "365\n",
+            "7565430\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x = 5\n",
+        "y = \"HELLO WORLD!, IT'S A SUNNY DAY \"\n",
+        "print(x)\n",
+        "print(y)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NnQXU_S9p0TO",
+        "outputId": "1ebb2b6e-481f-40e0-cfc2-2c5ec2508e2f"
+      },
+      "execution_count": 11,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n",
+            "HELLO WORLD!, IT'S A SUNNY DAY \n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# MANY VALUES TO MULTIPLE VARIABLES\n",
+        "x,y,z= \"CHERRY\" ,\"STRAWBERRY\",\"GRAPES\"\n",
+        "print(x)\n",
+        "print(y)\n",
+        "print(z)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BVGE7YCSqidM",
+        "outputId": "62406a4c-5666-463a-d4d6-5091c2203f29"
+      },
+      "execution_count": 12,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "CHERRY\n",
+            "STRAWBERRY\n",
+            "GRAPES\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#BASIC ARETHMETIC OPERATIONS\n",
+        "a = 10\n",
+        "b = 20\n",
+        "print(\"Addition =\",a + b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1sL5RPhurSOD",
+        "outputId": "10b990dd-04d4-43e5-f8f1-e0b1f3c86672"
+      },
+      "execution_count": 14,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Addition = 30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# UNDERSTANDING DATA TYPES\n",
+        "x = 10\n",
+        "y = 3.14\n",
+        "z = \"python\"\n",
+        "A = True\n",
+        "C = 3 + 2j\n",
+        "print(type(x))\n",
+        "print(type(y))\n",
+        "print(type(z))\n",
+        "print(type(A))\n",
+        "print(type(C))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pFGw2ABDrki-",
+        "outputId": "683a50fb-567c-4038-a841-8a5e5174f0ff"
+      },
+      "execution_count": 15,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "<class 'int'>\n",
+            "<class 'float'>\n",
+            "<class 'str'>\n",
+            "<class 'bool'>\n",
+            "<class 'complex'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# TAKING INPUT FROM THE USER\n",
+        "name = input(\"ENTER YOUR NAME : \")\n",
+        "age = int(input(\"ENTER YOUR AGE : \"))\n",
+        "print(\"Name:\",name)\n",
+        "print(\"Age:\",age)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nO1mBHJysHnN",
+        "outputId": "af49b2d7-f6df-45d8-c68f-7a5160a71623"
+      },
+      "execution_count": 16,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "ENTER YOUR NAME : Neha \n",
+            "ENTER YOUR AGE : 19\n",
+            "Name: Neha \n",
+            "Age: 19\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# 1] TAKE MARKS OF 5 SUBJECTS AND FIND SUM AND AVERAGE\n",
+        "e =int(input(\"enter marks of english :\"))\n",
+        "h = int(input(\"enter marks of hindi :\"))\n",
+        "m =int(input(\"enter marks of marathi :\"))\n",
+        "g =int(input(\"enter marks of german :\"))\n",
+        "c = int(input(\"enter marks of chemistry :\"))\n",
+        "\n",
+        "print(\"total marks = \",e+h+m+g+c)\n",
+        "print(\"average = \",(e+h+m+g+c)/5)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "yRWqQsIQtr5G",
+        "outputId": "56dddda5-2616-41d9-88d6-b785ab97bd1e"
+      },
+      "execution_count": 32,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter marks of english :99\n",
+            "enter marks of hindi :98\n",
+            "enter marks of marathi :97\n",
+            "enter marks of german :95\n",
+            "enter marks of chemistry :90\n",
+            "total marks =  479\n",
+            "average =  95.8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#python booleans\n",
+        "print(10>9)\n",
+        "print(10==9)\n",
+        "print(10<9)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Vg258ZNSxphz",
+        "outputId": "170757af-d12f-4f10-8921-8fc5765295df"
+      },
+      "execution_count": 30,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "True\n",
+            "False\n",
+            "False\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# SIMPLE CALCULATOR\n",
+        "a = int(input(\"enter first number :\"))\n",
+        "b = int(input(\"enter first number :\"))\n",
+        "print(\"Addition=\",a+b)\n",
+        "print(\"subtraction=\",a-b)\n",
+        "print(\"multiplication=\",a*b)\n",
+        "print(\"division=\",a/b)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WFuXdWdDx8v1",
+        "outputId": "2c674a78-7f65-42b5-a60a-19006768e3bb"
+      },
+      "execution_count": 33,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter first number :20\n",
+            "enter first number :50\n",
+            "Addition= 70\n",
+            "subtraction= -30\n",
+            "multiplication= 1000\n",
+            "division= 0.4\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
